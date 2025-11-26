@@ -1,7 +1,12 @@
 name: quick_settings_tile
-description: "A new Flutter plugin project."
+description: "A powerful and easy-to-use Flutter package for creating custom Quick Settings Tiles on Android devices. Add interactive tiles to your app that users can access directly from their device's quick settings panel."
 version: 0.0.1
-homepage:
+repository: https://github.com/iamapuneet/quick_settings_tile.git
+issue_tracker: https://github.com/iamapuneet/quick_settings_tile/issues
+homepage: https://github.com/iamapuneet/quick_settings_tile?tab=readme-ov-file#quick_settings_tile
+documentation: https://pub.dev/documentation/quick_settings_tile/latest
+topics: [quick-settings, tile, android, flutter, quick-settings-tile]
+
 
 environment:
   sdk: ^3.10.0

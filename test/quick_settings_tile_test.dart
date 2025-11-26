@@ -7,13 +7,13 @@ import 'package:plugin_platform_interface/plugin_platform_interface.dart';
 class MockQuickSettingsTilePlatform
     with MockPlatformInterfaceMixin
     implements QuickSettingsTilePlatform {
-
   @override
   Future<String?> getPlatformVersion() => Future.value('42');
 }
 
 void main() {
-  final QuickSettingsTilePlatform initialPlatform = QuickSettingsTilePlatform.instance;
+  final QuickSettingsTilePlatform initialPlatform =
+      QuickSettingsTilePlatform.instance;
 
   test('$MethodChannelQuickSettingsTile is the default instance', () {
     expect(initialPlatform, isInstanceOf<MethodChannelQuickSettingsTile>());
@@ -21,7 +21,8 @@ void main() {
 
   test('getPlatformVersion', () async {
     QuickSettingsTile quickSettingsTilePlugin = QuickSettingsTile();
-    MockQuickSettingsTilePlatform fakePlatform = MockQuickSettingsTilePlatform();
+    MockQuickSettingsTilePlatform fakePlatform =
+        MockQuickSettingsTilePlatform();
     QuickSettingsTilePlatform.instance = fakePlatform;
 
     expect(await quickSettingsTilePlugin.getPlatformVersion(), '42');
